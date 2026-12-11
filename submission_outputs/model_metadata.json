@@ -1,0 +1,24 @@
+{
+  "project": "PRCP-1001 Rice Leaf Disease Detection",
+  "selected_model": "Extra Trees",
+  "model_type": "classical_ml",
+  "classes": [
+    "Bacterial leaf blight",
+    "Brown spot",
+    "Leaf smut"
+  ],
+  "image_count_after_cleaning": 119,
+  "class_counts": {
+    "Bacterial leaf blight": 40,
+    "Brown spot": 40,
+    "Leaf smut": 39
+  },
+  "cv_macro_f1": 0.6513832463832464,
+  "test_accuracy": 0.8888888888888888,
+  "test_macro_f1": 0.8820512820512821,
+  "test_size": 18,
+  "seed": 42,
+  "image_size": 32,
+  "framework": "PyTorch for CNN; scikit-learn for classical ML",
+  "production_ready": false
+}
